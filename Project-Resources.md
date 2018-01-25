@@ -6,6 +6,6 @@ Instructors who are interested in adapting RMHP-Homebase for a different course 
 1. [Assignments](https://drive.google.com/drive/folders/0B89idqv1KuSVNXF5bktSN21CNjQ?usp=sharing)
 1. [Mini-lectures](https://drive.google.com/drive/folders/1MPfO-WIiSIHkktPwfewL4DaaUHlWwjQE?usp=sharing)
 1. [Final student presentation](https://drive.google.com/file/d/0B89idqv1KuSVVlBMQjQ2MFM4MFk/view?usp=sharing)
-1. [Student course evaluation](https://drive.google.com/file/d/)
+1. [Student course evaluation](https://drive.google.com/file/d/1jIfAXvN2Er5SoDm79T6OuvlN_C9kHeCj/view?usp=sharing)
 
 These resources are all licensed under a Creative Commons Attribution-ShareAlike 3.0 Unported License. The Code base is licensed under a GPL license.
